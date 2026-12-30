@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShopEase — Your one-stop destination for affordable fashion, electronics, footwear, and everyday accessories in India.">
+  <title>ShopEase | Your One-Stop Online Shopping Destination</title>
+
+  <!-- Google Fonts for clean, modern typography (falls back gracefully to system sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       HEADER & NAVIGATION BAR
+       Uses a CSS-only checkbox toggle for mobile menu
+       ============================================ -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <!-- Brand Logo & Name -->
+      <a href="#home" class="brand" aria-label="ShopEase Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+        </span>
+        <span class="brand-text">Shop<span class="brand-accent">Ease</span></span>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Navigation Links -->
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#categories" class="nav-link">Categories</a></li>
+          <li><a href="#products" class="nav-link">Products</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#products" class="nav-cta" aria-label="Jump to featured products">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span>Shop</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <!-- Hero Text Content -->
+        <div class="hero-content">
+          <span class="hero-badge">New Season Collection 2026</span>
+          <h1 class="hero-title">Welcome to <span>ShopEase</span></h1>
+          <p class="hero-subtitle">Your One-Stop Destination for Online Shopping!</p>
+          <p class="hero-description">
+            Discover curated fashion, smart electronics, everyday footwear, and timeless accessories—all crafted for quality and priced for value.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">
+              Shop Now
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#categories" class="btn btn-outline">Browse Categories</a>
+          </div>
+
+          <!-- Quick Trust Highlights -->
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>10,000+</strong>
+              <span>Happy Customers</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <strong>4.8 / 5</strong>
+              <span>Average Rating</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <strong>Free Delivery</strong>
+              <span>Orders above ₹999</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase -->
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img
+              src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=900&auto=format&fit=crop&q=80"
+              alt="Curated collection of stylish jackets, sweaters, and apparel on wooden hangers"
+            >
+            <div class="hero-floating-tag tag-top">
+              <span class="tag-dot" aria-hidden="true"></span>
+              <span>Up to 40% Off Essentials</span>
+            </div>
+            <div class="hero-floating-tag tag-bottom">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+              <span>100% Genuine Quality</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         PRODUCT CATEGORIES SECTION
+         4 Categories: Fashion, Electronics, Footwear, Accessories
+         ============================================ -->
+    <section id="categories" class="section categories-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Browse Collections</span>
+          <h2 class="section-title">Shop by Category</h2>
+          <p class="section-subtitle">Explore thoughtfully organized essentials tailored to your everyday lifestyle.</p>
+        </div>
+
+        <div class="categories-grid">
+          <!-- Category 1: Fashion -->
+          <a href="#products" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=800&auto=format&fit=crop&q=80"
+              alt="Modern fashion boutique showcasing neatly arranged clothing racks"
+              loading="lazy"
+            >
+            <div class="category-overlay">
+              <h3 class="category-title">Fashion</h3>
+              <span class="category-meta">Explore styles &rarr;</span>
+            </div>
+          </a>
+
+          <!-- Category 2: Electronics -->
+          <a href="#products" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=800&auto=format&fit=crop&q=80"
+              alt="Matte black wireless over-ear headphones representing electronics"
+              loading="lazy"
+            >
+            <div class="category-overlay">
+              <h3 class="category-title">Electronics</h3>
+              <span class="category-meta">Explore gadgets &rarr;</span>
+            </div>
+          </a>
+
+          <!-- Category 3: Footwear -->
+          <a href="#products" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&auto=format&fit=crop&q=80"
+              alt="Colorful modern athletic sneakers showcasing the footwear collection"
+              loading="lazy"
+            >
+            <div class="category-overlay">
+              <h3 class="category-title">Footwear</h3>
+              <span class="category-meta">Explore shoes &rarr;</span>
+            </div>
+          </a>
+
+          <!-- Category 4: Accessories -->
+          <a href="#products" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=800&auto=format&fit=crop&q=80"
+              alt="Classic stainless steel wristwatch representing everyday accessories"
+              loading="lazy"
+            >
+            <div class="category-overlay">
+              <h3 class="category-title">Accessories</h3>
+              <span class="category-meta">Explore accents &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         FEATURED PRODUCTS SECTION
+         8 Product Cards in a Responsive CSS Grid
+         ============================================ -->
+    <section id="products" class="section products-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Best Sellers</span>
+          <h2 class="section-title">Featured Products</h2>
+          <p class="section-subtitle">Handpicked favorites combining standout design, everyday comfort, and honest Indian Rupee pricing.</p>
+        </div>
+
+        <div class="products-grid">
+          <!-- Product 1: Sneakers -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge">Footwear</span>
+              <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop&q=80"
+                alt="Velocity Red Running Sneakers side profile"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Velocity Running Sneakers</h3>
+              <div class="product-rating" aria-label="Rated 4.8 out of 5 stars">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="rating-count">(148)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹3,499</span>
+                <span class="product-mrp">₹4,999</span>
+              </div>
+              <button type="button" class="btn-cart">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 2: Watch -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge">Accessories</span>
+              <img
+                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop&q=80"
+                alt="Minimalist white-dial quartz wristwatch on a clean light background"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Minimalist Quartz Watch</h3>
+              <div class="product-rating" aria-label="Rated 4.7 out of 5 stars">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="rating-count">(96)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹2,799</span>
+                <span class="product-mrp">₹3,999</span>
+              </div>
+              <button type="button" class="btn-cart">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 3: Headphones -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge">Electronics</span>
+              <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80"
+                alt="Aura Wireless Over-Ear Headphones on vibrant studio backdrop"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Aura Wireless Headphones</h3>
+              <div class="product-rating" aria-label="Rated 4.9 out of 5 stars">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="rating-count">(214)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹4,999</span>
+                <span class="product-mrp">₹6,999</span>
+              </div>
+              <button type="button" class="btn-cart">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 4: Handbag -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge">Fashion</span>
+              <img
+                src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&auto=format&fit=crop&q=80"
+                alt="Structured tan Sienna leather tote handbag"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Sienna Leather Handbag</h3>
+              <div class="product-rating" aria-label="Rated 4.8 out of 5 stars">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="rating-count">(122)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹3,299</span>
+                <span class="product-mrp">₹4,499</span>
+              </div>
+              <button type="button" class="btn-cart">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 5: Laptop -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge">Electronics</span>
+              <img
+                src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=800&auto=format&fit=crop&q=80"
+                alt="Ultra-slim modern silver ProBook 14-inch laptop"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">ProBook Slim Laptop 14"</h3>
+              <div class="product-rating" aria-label="Rated 4.9 out of 5 stars">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="rating-count">(83)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹54,999</span>
+                <span class="product-mrp">₹64,999</span>
+              </div>
+              <button type="button" class="btn-cart">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 6: Sunglasses -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge">Accessories</span>
+              <img
+                src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&auto=format&fit=crop&q=80"
+                alt="Solstice polarized aviator sunglasses with sleek frames"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Solstice Aviator Sunglasses</h3>
+              <div class="product-rating" aria-label="Rated 4.6 out of 5 stars">
+                <span class="stars" aria-hidden="true">★★★★☆</span>
+                <span class="rating-count">(74)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹1,299</span>
+                <span class="product-mrp">₹1,999</span>
+              </div>
+              <button type="button" class="btn-cart">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 7: Clothing -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge">Fashion</span>
+              <img
+                src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&auto=format&fit=crop&q=80"
+                alt="Classic white organic cotton crewneck t-shirt"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Classic Cotton Crewneck Tee</h3>
+              <div class="product-rating" aria-label="Rated 4.7 out of 5 stars">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="rating-count">(189)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹799</span>
+                <span class="product-mrp">₹1,199</span>
+              </div>
+              <button type="button" class="btn-cart">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 8: Boots -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge">Footwear</span>
+              <img
+                src="https://images.unsplash.com/photo-1638247025967-b4e38f787b76?w=800&auto=format&fit=crop&q=80"
+                alt="Handcrafted dark leather Chelsea boots"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Heritage Leather Boots</h3>
+              <div class="product-rating" aria-label="Rated 4.8 out of 5 stars">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="rating-count">(109)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹4,299</span>
+                <span class="product-mrp">₹5,999</span>
+              </div>
+              <button type="button" class="btn-cart">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                Add to Cart
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT US SECTION
+         ============================================ -->
+    <section id="about" class="section about-section">
+      <div class="container about-layout">
+        <div class="about-copy">
+          <span class="section-kicker">Our Story</span>
+          <h2 class="section-title">About ShopEase</h2>
+          <p>
+            At <strong>ShopEase</strong>, we believe great shopping should be simple, joyful, and accessible to everyone. Founded with a clear mission to bring quality products at affordable prices, we carefully curate everyday essentials across fashion, electronics, footwear, and accessories.
+          </p>
+          <p>
+            From reliable gadgets to timeless wardrobe staples, every product on ShopEase is chosen for durability, style, and honest value—so you can shop with confidence every single time.
+          </p>
+        </div>
+
+        <div class="about-features">
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h3>Quality Assured</h3>
+              <p>Every item is hand-selected and checked for lasting comfort and finish.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="1" x2="12" y2="23"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>Affordable Prices</h3>
+              <p>Transparent Indian Rupee pricing with everyday deals and zero hidden charges.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13"></rect>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <div>
+              <h3>Fast &amp; Reliable</h3>
+              <p>Swift doorstep delivery across India with hassle-free 7-day easy returns.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER & CONTACT SECTION
+       ============================================ -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand-col">
+          <a href="#home" class="brand footer-brand" aria-label="ShopEase Home">
+            <span class="brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </span>
+            <span class="brand-text">Shop<span class="brand-accent">Ease</span></span>
+          </a>
+          <p class="footer-description">
+            Your one-stop online shopping destination for modern fashion, electronics, footwear, and accessories at honest prices.
+          </p>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Social Column -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Get in Touch</h3>
+          <p class="footer-contact-line">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <a href="mailto:support@shopease.in">support@shopease.in</a>
+          </p>
+
+          <div class="social-links" aria-label="Social media links">
+            <a href="#contact" class="social-link" aria-label="ShopEase on Facebook">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="ShopEase on Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="ShopEase on X (Twitter)">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4l16 16"></path>
+                <path d="M20 4L4 20"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="ShopEase on YouTube">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 ShopEase. All rights reserved.</p>
+        <p>Crafted with care using HTML5 &amp; CSS3.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
